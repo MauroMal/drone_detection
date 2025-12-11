@@ -1,0 +1,11 @@
+/data
+/data_merged/images
+/data_merged/labels
+/data_hf/images
+/data_hf/labels
+/drone_dataset_yolo
+/runs/yolov8_drone_kaggle
+/runs/yolov8_drone_merged2
+/drone_data.yaml
+/yolo11n.pt
+/train_yolo.py
